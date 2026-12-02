@@ -10,6 +10,7 @@
 
 ### Internal
 
+* ⬆ Bump certifi from 2026.6.17 to 2026.10.19. PR [#92](https://github.com/tiangolo/issue-manager/pull/92) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#95](https://github.com/tiangolo/issue-manager/pull/95) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 👷 Specify uv version as `version: "latest-known"` for `setup-uv` action. PR [#84](https://github.com/tiangolo/issue-manager/pull/84) by [@YuriiMotov](https://github.com/YuriiMotov).
 * ⬆ Bump the github-actions group across 1 directory with 2 updates. PR [#88](https://github.com/tiangolo/issue-manager/pull/88) by [@dependabot[bot]](https://github.com/apps/dependabot).
