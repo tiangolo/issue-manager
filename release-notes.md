@@ -10,6 +10,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group across 1 directory with 3 updates. PR [#97](https://github.com/tiangolo/issue-manager/pull/97) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the python-packages group across 1 directory with 3 updates. PR [#94](https://github.com/tiangolo/issue-manager/pull/94) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump certifi from 2026.6.17 to 2026.10.19. PR [#92](https://github.com/tiangolo/issue-manager/pull/92) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#95](https://github.com/tiangolo/issue-manager/pull/95) by [@YuriiMotov](https://github.com/YuriiMotov).
