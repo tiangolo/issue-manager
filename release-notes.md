@@ -10,6 +10,7 @@
 
 ### Internal
 
+* ⬆️ Update the Docker image to stable Python 3.15.3. PR [#99](https://github.com/tiangolo/issue-manager/pull/99) by [@tiangolo](https://github.com/tiangolo).
 * 🔨 Delete `issue-manager` workflow. PR [#98](https://github.com/tiangolo/issue-manager/pull/98) by [@YuriiMotov](https://github.com/YuriiMotov).
 * ⬆ Bump the github-actions group across 1 directory with 3 updates. PR [#97](https://github.com/tiangolo/issue-manager/pull/97) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the python-packages group across 1 directory with 3 updates. PR [#94](https://github.com/tiangolo/issue-manager/pull/94) by [@dependabot[bot]](https://github.com/apps/dependabot).
