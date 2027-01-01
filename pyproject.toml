@@ -5,10 +5,10 @@ requires-python = ">=3.14"
 dependencies = [
     "PyGithub",
     "pydantic>=2.14.4,<3.0.0",
-    "pydantic-settings>=2.16.3,<3.0.0",
+    "pydantic-settings>=2.16.4,<3.0.0",
 ]
 
 [dependency-groups]
 dev = [
-    "typer>=0.29.2,<1.0.0",
+    "typer>=0.29.5,<1.0.0",
 ]
